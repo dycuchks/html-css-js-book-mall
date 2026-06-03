@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>在线图书商城 - 首页</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">📚 图书商城</a>
+            <ul class="nav-menu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="html/category.html">图书分类</a></li>
+                <li><a href="html/cart.html">购物车</a></li>
+                <li><a href="html/profile.html">个人中心</a></li>
+                <li><a href="html/login.html">登录</a></li>
+                <li><a href="html/register.html">注册</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 版心容器 -->
+    <div class="container">
+        <!-- 轮播图 -->
+        <section class="hero-banner">
+            <div class="carousel">
+                <!-- 轮播图容器 -->
+                <div class="carousel-container">
+                    <!-- 轮播图片 -->
+                    <div class="carousel-slide active">
+                        <img src="Images/lbt1.png" alt="轮播图1" onclick="location.href='html/category.html'">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="Images/lbt2.png" alt="轮播图2" onclick="location.href='html/category.html'">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="Images/lbt3.png" alt="轮播图3" onclick="location.href='html/category.html'">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="Images/lbt4.png" alt="轮播图4" onclick="location.href='html/category.html'">
+                    </div>
+                </div>
+                
+                <!-- 轮播指示器 -->
+                <div class="carousel-indicators">
+                    <span class="indicator active" onclick="changeSlide(0)"></span>
+                    <span class="indicator" onclick="changeSlide(1)"></span>
+                    <span class="indicator" onclick="changeSlide(2)"></span>
+                    <span class="indicator" onclick="changeSlide(3)"></span>
+                </div>
+                
+                <!-- 轮播控制按钮 -->
+                <button class="carousel-btn prev" onclick="prevSlide()">‹</button>
+                <button class="carousel-btn next" onclick="nextSlide()">›</button>
+            </div>
+        </section>
+        
+        <script>
+            // 轮播图功能
+            let currentSlide = 0;
+            const slides = document.querySelectorAll('.carousel-slide');
+            const indicators = document.querySelectorAll('.indicator');
+            const carouselContainer = document.querySelector('.carousel-container');
+            let slideInterval;
+            
+            // 显示指定幻灯片
+            function showSlide(index) {
+                // 隐藏所有幻灯片
+                slides.forEach(slide => {
+                    slide.classList.remove('active');
+                });
+                
+                // 移除所有指示器的激活状态
+                indicators.forEach(indicator => {
+                    indicator.classList.remove('active');
+                });
+                
+                // 显示当前幻灯片和指示器
+                slides[index].classList.add('active');
+                indicators[index].classList.add('active');
+                
+                currentSlide = index;
+            }
+            
+            // 切换到指定幻灯片
+            function changeSlide(index) {
+                showSlide(index);
+                resetInterval();
+            }
+            
+            // 上一张
+            function prevSlide() {
+                let newIndex = currentSlide - 1;
+                if (newIndex < 0) {
+                    newIndex = slides.length - 1;
+                }
+                showSlide(newIndex);
+                resetInterval();
+            }
+            
+            // 下一张
+            function nextSlide() {
+                let newIndex = currentSlide + 1;
+                if (newIndex >= slides.length) {
+                    newIndex = 0;
+                }
+                showSlide(newIndex);
+                resetInterval();
+            }
+            
+            // 重置自动播放定时器
+            function resetInterval() {
+                clearInterval(slideInterval);
+                slideInterval = setInterval(nextSlide, 3000);
+            }
+            
+            // 初始化自动播放
+            slideInterval = setInterval(nextSlide, 3000);
+        </script>
+
+        <!-- 热销图书 -->
+        <section class="book-section">
+            <h2 class="section-title">热销图书</h2>
+            <div class="book-grid">
+                <div class="book-card" onclick="location.href='html/detail.html?id=st'">
+                    <img src="Images/st.png" alt="三体" class="book-cover">
+                    <div class="book-info">
+                        <h3 class="book-title">三体</h3>
+                        <p class="book-author">刘慈欣</p>
+                        <p class="book-price">¥39.00</p>
+                    </div>
+                </div>
+                <div class="book-card" onclick="location.href='html/detail.html?id=hz'">
+                    <img src="Images/hz.png" alt="活着" class="book-cover">
+                    <div class="book-info">
+                        <h3 class="book-title">活着</h3>
+                        <p class="book-author">余华</p>
+                        <p class="book-price">¥28.00</p>
+                    </div>
+                </div>
+                <div class="book-card" onclick="location.href='html/detail.html?id=bngd'">
+                    <img src="Images/bngd.png" alt="百年孤独" class="book-cover">
+                    <div class="book-info">
+                        <h3 class="book-title">百年孤独</h3>
+                        <p class="book-author">加西亚·马尔克斯</p>
+                        <p class="book-price">¥45.00</p>
+                    </div>
+                </div>
+                <div class="book-card" onclick="location.href='html/detail.html?id=wc'">
+                    <img src="Images/wc.png" alt="围城" class="book-cover">
+                    <div class="book-info">
+                        <h3 class="book-title">围城</h3>
+                        <p class="book-author">钱钟书</p>
+                        <p class="book-price">¥32.00</p>
+                    </div>
+                </div>
+                <div class="book-card" onclick="location.href='html/detail.html?id=pf'">
+                    <img src="Images/pfdsj.png" alt="平凡的世界" class="book-cover">
+                    <div class="book-info">
+                        <h3 class="book-title">平凡的世界</h3>
+                        <p class="book-author">路遥</p>
+                        <p class="book-price">¥88.00</p>
+                    </div>
+                </div>
+                <div class="book-card" onclick="location.href='html/detail.html?id=hlm'">
+                    <img src="Images/hlm.png" alt="红楼梦" class="book-cover">
+                    <div class="book-info">
+                        <h3 class="book-title">红楼梦</h3>
+                        <p class="book-author">曹雪芹</p>
+                        <p class="book-price">¥68.00</p>
+                    </div>
+                </div>
+                <div class="book-card" onclick="location.href='html/detail.html?id=sjjs'">
+                    <img src="Images/sjjs.png" alt="时间简史" class="book-cover">
+                    <div class="book-info">
+                        <h3 class="book-title">时间简史</h3>
+                        <p class="book-author">史蒂芬·霍金</p>
+                        <p class="book-price">¥58.00</p>
+                    </div>
+                </div>
+                <div class="book-card" onclick="location.href='html/detail.html?id=rljs'">
+                    <img src="Images/rljs.png" alt="人类简史" class="book-cover">
+                    <div class="book-info">
+                        <h3 class="book-title">人类简史</h3>
+                        <p class="book-author">尤瓦尔·赫拉利</p>
+                        <p class="book-price">¥68.00</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 图书分类 -->
+        <section class="category-section">
+            <h2 class="section-title">图书分类</h2>
+            <div class="category-grid">
+                <a href="html/category.html?type=literature" class="category-card">
+                    <div class="category-icon">📖</div>
+                    <h3>文学</h3>
+                </a>
+                <a href="html/category.html?type=science" class="category-card">
+                    <div class="category-icon">🔬</div>
+                    <h3>科技</h3>
+                </a>
+                <a href="html/category.html?type=children" class="category-card">
+                    <div class="category-icon">👶</div>
+                    <h3>少儿</h3>
+                </a>
+                <a href="html/category.html?type=art" class="category-card">
+                    <div class="category-icon">🎨</div>
+                    <h3>艺术</h3>
+                </a>
+                <a href="html/category.html?type=history" class="category-card">
+                    <div class="category-icon">📜</div>
+                    <h3>历史</h3>
+                </a>
+                <a href="html/category.html?type=business" class="category-card">
+                    <div class="category-icon">💼</div>
+                    <h3>经济</h3>
+                </a>
+            </div>
+        </section>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>联系我们</h3>
+                    <p>地址：广东科技学院松山湖校区</p>
+                    <p>电话：400-123-4567</p>
+                    <p>邮箱：cdx@qq.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>营业时间</h3>
+                    <p>周一至周日：9:00 - 21:00</p>
+                    <p>客服QQ：123456789</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 蔡东昕 在线图书商城 版权所有</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+

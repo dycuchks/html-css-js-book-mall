@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>购物车 - 在线图书商城</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">📚 图书商城</a>
+            <ul class="nav-menu">
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="category.html">图书分类</a></li>
+                <li><a href="cart.html">购物车</a></li>
+                <li><a href="profile.html">个人中心</a></li>
+                <li><a href="login.html">登录</a></li>
+                <li><a href="register.html">注册</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 版心容器 -->
+    <div class="container">
+        <div class="cart-page">
+            <div class="cart-container">
+                <h2>购物车</h2>
+                <table class="cart-table">
+                    <thead>
+                        <tr>
+                            <th>商品信息</th>
+                            <th>单价</th>
+                            <th>数量</th>
+                            <th>小计</th>
+                            <th>操作</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div style="display: flex; align-items: center; gap: 15px;">
+                                    <img src="../Images/st.png" alt="三体" class="cart-item-image">
+                                    <div>
+                                        <div class="cart-item-name">三体</div>
+                                        <div class="cart-item-author">刘慈欣</div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="cart-item-price">¥39.00</td>
+                            <td>
+                                <div class="cart-quantity">
+                                    <input type="number" value="1" min="1" max="99">
+                                </div>
+                            </td>
+                            <td class="cart-item-total">¥39.00</td>
+                            <td><a href="#" class="cart-item-delete">删除</a></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div style="display: flex; align-items: center; gap: 15px;">
+                                    <img src="../Images/hz.png" alt="活着" class="cart-item-image">
+                                    <div>
+                                        <div class="cart-item-name">活着</div>
+                                        <div class="cart-item-author">余华</div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="cart-item-price">¥28.00</td>
+                            <td>
+                                <div class="cart-quantity">
+                                    <input type="number" value="2" min="1" max="99">
+                                </div>
+                            </td>
+                            <td class="cart-item-total">¥56.00</td>
+                            <td><a href="#" class="cart-item-delete">删除</a></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div style="display: flex; align-items: center; gap: 15px;">
+                                    <img src="../Images/bngd.png" alt="百年孤独" class="cart-item-image">
+                                    <div>
+                                        <div class="cart-item-name">百年孤独</div>
+                                        <div class="cart-item-author">加西亚·马尔克斯</div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="cart-item-price">¥45.00</td>
+                            <td>
+                                <div class="cart-quantity">
+                                    <input type="number" value="1" min="1" max="99">
+                                </div>
+                            </td>
+                            <td class="cart-item-total">¥45.00</td>
+                            <td><a href="#" class="cart-item-delete">删除</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="cart-summary">
+                    <div>
+                        <span class="cart-total">总计：</span>
+                        <span class="cart-total-price">¥140.00</span>
+                    </div>
+                    <div class="cart-actions">
+                        <a href="../index.html" class="btn-continue">继续购物</a>
+                        <button class="btn-checkout" onclick="alert('跳转到结算页面！')">去结算</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>联系我们</h3>
+                    <p>地址：广东科技学院松山湖校区</p>
+                    <p>电话：400-123-4567</p>
+                    <p>邮箱：cdx@qq.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>营业时间</h3>
+                    <p>周一至周日：9:00 - 21:00</p>
+                    <p>客服QQ：123456789</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 在线图书商城 版权所有</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+

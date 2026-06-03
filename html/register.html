@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>用户注册 - 在线图书商城</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">📚 图书商城</a>
+            <ul class="nav-menu">
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="category.html">图书分类</a></li>
+                <li><a href="cart.html">购物车</a></li>
+                <li><a href="profile.html">个人中心</a></li>
+                <li><a href="login.html">登录</a></li>
+                <li><a href="register.html">注册</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 版心容器 -->
+    <div class="container">
+        <div class="form-wrapper">
+            <div class="form-container">
+                <h2 class="form-title">用户注册</h2>
+                <form action="#" method="post">
+                    <div class="form-group">
+                        <label for="username">用户名</label>
+                        <input type="text" id="username" name="username" placeholder="请输入用户名" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">密码</label>
+                        <input type="password" id="password" name="password" placeholder="请输入密码" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirm-password">确认密码</label>
+                        <input type="password" id="confirm-password" name="confirm-password" placeholder="请再次输入密码" required>
+                    </div>
+                    <div class="form-group">
+                        <label>性别</label>
+                        <div class="radio-group">
+                            <label>
+                                <input type="radio" name="gender" value="male" required>
+                                男
+                            </label>
+                            <label>
+                                <input type="radio" name="gender" value="female" required>
+                                女
+                            </label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">手机号</label>
+                        <input type="tel" id="phone" name="phone" placeholder="请输入手机号" pattern="[0-9]{11}" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">邮箱</label>
+                        <input type="email" id="email" name="email" placeholder="请输入邮箱地址" required>
+                    </div>
+                    <button type="submit" class="btn-submit">注册</button>
+                    <div class="form-footer">
+                        <p>已有账号？<a href="login.html">立即登录</a></p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>联系我们</h3>
+                    <p>地址：广东科技学院松山湖校区</p>
+                    <p>电话：400-123-4567</p>
+                    <p>邮箱：cdx@qq.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>营业时间</h3>
+                    <p>周一至周日：9:00 - 21:00</p>
+                    <p>客服QQ：123456789</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 在线图书商城 版权所有</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+

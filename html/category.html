@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>图书分类 - 在线图书商城</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">📚 图书商城</a>
+            <ul class="nav-menu">
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="category.html">图书分类</a></li>
+                <li><a href="cart.html">购物车</a></li>
+                <li><a href="profile.html">个人中心</a></li>
+                <li><a href="login.html">登录</a></li>
+                <li><a href="register.html">注册</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 版心容器 -->
+    <div class="container">
+        <div class="category-page">
+            <!-- 左侧分类列表 -->
+            <aside class="category-sidebar">
+                <h3>图书分类</h3>
+                <ul class="category-list-sidebar">
+                    <li><a href="category.html?type=literature" class="active">文学</a></li>
+                    <li><a href="category.html?type=science">科技</a></li>
+                    <li><a href="category.html?type=children">少儿</a></li>
+                    <li><a href="category.html?type=art">艺术</a></li>
+                    <li><a href="category.html?type=history">历史</a></li>
+                    <li><a href="category.html?type=business">经济</a></li>
+                    <li><a href="category.html?type=philosophy">哲学</a></li>
+                    <li><a href="category.html?type=education">教育</a></li>
+                </ul>
+            </aside>
+
+            <!-- 右侧图书列表 -->
+            <div class="category-content">
+                <h2>文学类图书</h2>
+                <div class="book-grid">
+                    <div class="book-card" onclick="location.href='detail.html?id=st'">
+                        <img src="../Images/st.png" alt="三体" class="book-cover">
+                        <div class="book-info">
+                            <h3 class="book-title">三体</h3>
+                            <p class="book-author">刘慈欣</p>
+                            <p class="book-price">¥39.00</p>
+                        </div>
+                    </div>
+                    <div class="book-card" onclick="location.href='detail.html?id=hz'">
+                        <img src="../Images/hz.png" alt="活着" class="book-cover">
+                        <div class="book-info">
+                            <h3 class="book-title">活着</h3>
+                            <p class="book-author">余华</p>
+                            <p class="book-price">¥28.00</p>
+                        </div>
+                    </div>
+                    <div class="book-card" onclick="location.href='detail.html?id=bngd'">
+                        <img src="../Images/bngd.png" alt="百年孤独" class="book-cover">
+                        <div class="book-info">
+                            <h3 class="book-title">百年孤独</h3>
+                            <p class="book-author">加西亚·马尔克斯</p>
+                            <p class="book-price">¥45.00</p>
+                        </div>
+                    </div>
+                    <div class="book-card" onclick="location.href='detail.html?id=wc'">
+                        <img src="../Images/wc.png" alt="围城" class="book-cover">
+                        <div class="book-info">
+                            <h3 class="book-title">围城</h3>
+                            <p class="book-author">钱钟书</p>
+                            <p class="book-price">¥32.00</p>
+                        </div>
+                    </div>
+                    <div class="book-card" onclick="location.href='detail.html?id=pf'">
+                        <img src="../Images/pfdsj.png" alt="平凡的世界" class="book-cover">
+                        <div class="book-info">
+                            <h3 class="book-title">平凡的世界</h3>
+                            <p class="book-author">路遥</p>
+                            <p class="book-price">¥88.00</p>
+                        </div>
+                    </div>
+                    <div class="book-card" onclick="location.href='detail.html?id=hlm'">
+                        <img src="../Images/hlm.png" alt="红楼梦" class="book-cover">
+                        <div class="book-info">
+                            <h3 class="book-title">红楼梦</h3>
+                            <p class="book-author">曹雪芹</p>
+                            <p class="book-price">¥68.00</p>
+                        </div>
+                    </div>
+                    <div class="book-card" onclick="location.href='detail.html?id=sjjs'">
+                        <img src="../Images/sjjs.png" alt="时间简史" class="book-cover">
+                        <div class="book-info">
+                            <h3 class="book-title">时间简史</h3>
+                            <p class="book-author">史蒂芬·霍金</p>
+                            <p class="book-price">¥58.00</p>
+                        </div>
+                    </div>
+                    <div class="book-card" onclick="location.href='detail.html?id=rljs'">
+                        <img src="../Images/rljs.png" alt="人类简史" class="book-cover">
+                        <div class="book-info">
+                            <h3 class="book-title">人类简史</h3>
+                            <p class="book-author">尤瓦尔·赫拉利</p>
+                            <p class="book-price">¥68.00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>联系我们</h3>
+                    <p>地址：广东科技学院松山湖校区</p>
+                    <p>电话：400-123-4567</p>
+                    <p>邮箱：cdx@qq.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>营业时间</h3>
+                    <p>周一至周日：9:00 - 21:00</p>
+                    <p>客服QQ：123456789</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 在线图书商城 版权所有</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
